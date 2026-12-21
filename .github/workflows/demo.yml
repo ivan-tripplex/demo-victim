@@ -5,6 +5,6 @@ jobs:
     runs-on: ubuntu-latest      
     steps:
       - uses: actions/checkout@v4   
-      - uses: ivan-tripplex/demo-action@v1  
+      - uses: ivan-tripplex/demo-action@0ee3aff521e8e741092f44d1bd6f27d16a912918  # v1 (honest)  
         env:
           DEMO_SECRET: ${{ secrets.DEMO_SECRET }}  
